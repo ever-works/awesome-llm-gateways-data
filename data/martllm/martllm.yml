@@ -1,9 +1,9 @@
-name: UberLLM
+name: MartLLM
 description: Hosted API that accepts OpenAI and Anthropic wire formats with one
   key for every model in its catalog, sends each call to a third-party provider,
   bills what that provider charged from a prepaid balance, and supports per-key
   spend limits and per-minute rate limits. Proprietary commercial product.
-source_url: https://uberllm.dev/docs/quickstart
+source_url: https://martllm.com/docs/quickstart
 category: Model Routers
 tags:
   - managed
@@ -15,7 +15,7 @@ markdown: >-
   ## Overview
 
 
-  UberLLM is a hosted API that accepts OpenAI and Anthropic wire formats with
+  MartLLM (formerly UberLLM) is a hosted API that accepts OpenAI and Anthropic wire formats with
   one key for every model in its catalog. It sends each call to a third-party
   provider, bills what that provider charged from a prepaid balance, and
   supports per-key spend limits and per-minute rate limits.
@@ -52,6 +52,6 @@ markdown: >-
   ## Official Website
 
 
-  https://uberllm.dev/docs/quickstart
-brand: UberLLM
-updated_at: 2026-11-21 03:19
+  https://martllm.com/docs/quickstart
+brand: MartLLM
+updated_at: 2026-12-06 12:00
