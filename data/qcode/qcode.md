@@ -1,6 +1,6 @@
 ## Overview
 
-QCode.cc gives developers one API key for Claude, GPT, Gemini and Chinese models (GLM, Kimi, DeepSeek, Qwen, MiniMax, StepFun). The request path selects the protocol: Anthropic Messages at \`https://api.qcode.cc/api\`, OpenAI Chat Completions and Responses at \`https://api.qcode.cc/openai/v1\`, and Google Gemini at \`https://api.qcode.cc/gemini\`. Claude models are served only on the Anthropic endpoint, GPT models only on the OpenAI endpoint and Gemini models only on the Gemini endpoint; the Chinese models work on both the Anthropic and OpenAI Chat endpoints. Regional hosts are asia.qcode.cc and us.qcode.cc.
+QCode.cc gives developers one API key for Claude, GPT, Gemini and Chinese models (GLM, Kimi, DeepSeek, Qwen, MiniMax, StepFun). The request path selects the protocol: Anthropic Messages at `https://api.qcode.cc/api`, OpenAI Chat Completions and Responses at `https://api.qcode.cc/openai/v1`, and Google Gemini at `https://api.qcode.cc/gemini`. Claude models are served only on the Anthropic endpoint, GPT models only on the OpenAI endpoint and Gemini models only on the Gemini endpoint; GLM, Kimi, DeepSeek and Qwen work on both the Anthropic and OpenAI Chat endpoints. Regional hosts are asia.qcode.cc and us.qcode.cc.
 
 ## Models
 
