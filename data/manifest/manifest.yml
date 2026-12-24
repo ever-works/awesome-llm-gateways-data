@@ -1,11 +1,11 @@
 name: "Manifest"
 description: "Manifest is an open-source AI router providing OpenAI- and Anthropic-compatible endpoints with fallback routing tiers, per-key spending limits, and request logging."
 source_url: "https://manifest.build"
-category: "Open-Source Gateways"
+category: "Open Source Gateways"
 tags:
   - "open-source"
   - "self-hosted"
   - "api"
 icon_url: "https://icons.duckduckgo.com/ip3/manifest.build.ico"
-markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://manifest.build>\n- Repository: <https://github.com/mnfst/llm-gateway>\n\nLicense: MIT.\n"
+markdown: "## Pricing\n\nThe self-hosted gateway is free and open source. Manifest Cloud is $19 a month.\n\n## Links\n\n- Website: <https://manifest.build>\n- Repository: <https://github.com/mnfst/llm-gateway>\n\nLicense: MIT.\n"
 updated_at: "2026-12-18 12:00"
