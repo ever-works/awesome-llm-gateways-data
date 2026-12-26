@@ -11,7 +11,7 @@ DropRouter is a hosted API that accepts OpenAI Chat Completions, OpenAI Response
 
 ## Pricing
 
-Prepaid balance, charged per call at the listed model price. No monthly fee. Eligible new accounts can try selected chat models with $1 in credit.
+Prepaid balance, charged per call at the listed model price. No monthly fee. Eligible new accounts can try any model with $1 in credit.
 
 ## Licensing
 
