@@ -7,5 +7,5 @@ tags:
   - "self-hosted"
   - "api"
 icon_url: "https://icons.duckduckgo.com/ip3/manifest.build.ico"
-markdown: "## Pricing\n\nThe self-hosted gateway is free and open source. Manifest Cloud is $19 a month.\n\n## Links\n\n- Website: <https://manifest.build>\n- Repository: <https://github.com/mnfst/llm-gateway>\n\nLicense: MIT.\n"
+markdown: "## Pricing\n\nManifest is free and open source, and runs on your own server.\n\n## Links\n\n- Website: <https://manifest.build>\n- Repository: <https://github.com/mnfst/manifest>\n\nLicense: MIT.\n"
 updated_at: "2026-12-18 12:00"
